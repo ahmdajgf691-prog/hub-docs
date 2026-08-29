@@ -34,3 +34,4 @@ pip install black watchdog
 # run `doc-builder preview` cmd
 doc-builder preview hub {YOUR_PATH}/hub-docs/docs/hub/ --not_python_module
 ```
+https://youtube.com/shorts/04sRm8JN4Tk?si=fPC7Znt-NsLIHeQO
